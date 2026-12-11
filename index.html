@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#102d3b"><title>Neo Finder | Devolução de objeto</title><link rel="stylesheet" href="style.css"><script defer src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body><main>
+<header><div class="brand"><span class="logo" aria-hidden="true">N</span> NEO FINDER <span class="version">01</span></div><div class="hero"><span class="eyebrow">DEVOLUÇÃO DE OBJETO</span><h1>Encontrou meu<br><span id="item-title">caderno</span>?</h1><p>Olá! Sou <strong id="owner">Tiago</strong>. Obrigado por ajudar a devolver este objeto.</p><span class="itemid" id="item-id">NF-0001</span></div></header>
+<section class="panel"><h2>Avise o proprietário</h2><p class="muted">Conte onde encontrou o objeto e como posso combinar a devolução.</p><div id="demo" class="notice" hidden>Modo de teste: nenhum e-mail será enviado. Os dados ficam apenas nesta página até você fechá-la.</div>
+<form id="finder" autocomplete="off" method="post">
+<label for="message">Onde está o objeto? <span class="optional">obrigatório</span></label><textarea id="message" maxlength="1000" rows="3" placeholder="Ex.: deixei o caderno na recepção..." required></textarea>
+<label for="name">Seu nome <span class="optional">opcional</span></label><input id="name" maxlength="80" autocomplete="name" placeholder="Como posso chamar você?">
+<label for="contact">Seu contato <span class="optional">opcional</span></label><input id="contact" maxlength="120" placeholder="Telefone, WhatsApp ou e-mail">
+<div class="loc"><div class="loctop"><div class="pin" aria-hidden="true">⌖</div><div><strong>Localização do encontro</strong><p class="muted">Compartilhe somente se estiver no local do objeto.</p></div></div><button class="secondary" id="locate" type="button">Compartilhar minha localização</button><p id="location-status" class="muted" role="status" aria-live="polite">Nenhuma localização adicionada.</p><button type="button" id="remove-location" class="textbutton" hidden>Remover localização</button></div>
+<div class="privacy"><strong>Seus dados, sua escolha.</strong><p>A página não solicita câmera nem localização automaticamente. Apenas os campos que você preencher e a localização que optar por adicionar serão enviados ao proprietário via Formspree, após sua confirmação. O serviço de hospedagem e o de formulário podem processar dados técnicos conforme suas políticas. Não compartilhe documentos ou informações sensíveis.</p><a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacidade do Formspree</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Privacidade do GitHub</a></div>
+<label class="consent"><input id="consent" type="checkbox" required> <span>Concordo em enviar as informações acima ao proprietário para ajudar na devolução.</span></label>
+<button id="send" class="primary" type="submit" disabled>Enviar aviso ao proprietário</button><p id="result" role="status" aria-live="polite" tabindex="-1"></p>
+</form><noscript>Ative o JavaScript para usar este formulário. Nenhuma informação será enviada sem ele.</noscript></section>
+<footer>NEO FINDER · Pequenas coisas merecem voltar para casa.</footer></main></body></html>
